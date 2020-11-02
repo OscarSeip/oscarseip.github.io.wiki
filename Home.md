@@ -1,7 +1,7 @@
 # Theaters of Knowledge Documentation
 
 ## Resources
-* List of institutional manifest links
+* [List of institutional IIIF manifest links](https://github.com/OscarSeip/oscarseip.github.io/wiki/List-of-institutional-IIIF-manifest-links)
 * Code to initiate Mirador on a static html page (e.g. Github Pages) 
 
 ## Documentation
