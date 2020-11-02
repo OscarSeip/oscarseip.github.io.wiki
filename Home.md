@@ -1,4 +1,4 @@
-# Theaters of Knowledge Documentation
+# Theaters of Knowledge Project Documentation
 
 ## Resources
 * [List of institutional IIIF manifest links](https://github.com/OscarSeip/oscarseip.github.io/wiki/List-of-institutional-IIIF-manifest-links)
