@@ -5,4 +5,4 @@
 * Code to initiate Mirador on a static html page (e.g. Github Pages) 
 
 ## Documentation
-* Documented workflow for the project
+* [Documented workflow for the project](https://github.com/OscarSeip/oscarseip.github.io/wiki/Documented-workflow-for-the-project)
