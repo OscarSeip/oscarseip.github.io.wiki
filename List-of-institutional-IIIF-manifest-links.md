@@ -6,5 +6,5 @@ Navigate to the digital object and check the url for the unique identifier. Repl
 `https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11111565`
 * The Internet Archive
 `https://iiif.archivelab.org/iiif/teatroseraficode00salv/manifest.json`
-* Herzog August Amalie Bibliothek
+* Herzog August Amalia Bibliothek
 `https://haab-digital.klassik-stiftung.de/viewer/rest/iiif/manifests/1222642654/manifest/`
