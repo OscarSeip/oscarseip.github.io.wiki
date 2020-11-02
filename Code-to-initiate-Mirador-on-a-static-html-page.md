@@ -1,4 +1,4 @@
-The following code can be pasted into a static html webpage (e.g. Github pages) in order to instantiate Mirador. Then, in order to add your own manifests, you can  replace the examples that are provided in the "catalog" with your own.
+The following code can be pasted into a static html webpage in order to install Mirador (for more information see: https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions#q-how-do-i-install-mirador). Then, in order to add your own manifests, you can  replace the examples that are provided in the "catalog" with your own.
 
 
     <!DOCTYPE html>
