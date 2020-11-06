@@ -6,7 +6,7 @@ A bibliography of all the books that have the word theatre in their title has be
 The original IIIF manifests have been copied to a Github repository, which makes it possible to change the properties and metadata that is included in the manifest. Each of these copied manifests is stored in a folder, which corresponds to an unique identifier that has been assigned by Zotero. This identifier can be viewed by exporting the library or by reading the url in the Public Zotero Library when the item is selected.
 
 ### Annotation
-For this project, in order to make annotations we have relied on Glen Robson's [Simple Annotation Server](https://github.com/glenrobson/SimpleAnnotationServer)
+In order to add annotations to the printed books we have relied for this project on Glen Robson's [Simple Annotation Server](https://github.com/glenrobson/SimpleAnnotationServer)
 
 ### Transcription
 For this project, we have relied on the Transkribus platform for OCR and HTR transcriptions of the manifests.
