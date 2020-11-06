@@ -14,6 +14,8 @@ Navigate to the digital object and check the url for the unique identifier. Repl
 `https://wellcomelibrary.org/iiif/b30334615/manifest`
 * Niedersächsische Staats- und Universitätsbibliothek Göttingen\
 `https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN785314261/manifest`
+* Universitäts- und Landesbibliothek Sachsen-Anhalt\
+`http://digitale.bibliothek.uni-halle.de/i3f/v20/661722/manifest`
 
 ### Images
 * Wellcome Library\
