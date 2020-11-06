@@ -13,7 +13,7 @@ Navigate to the digital object and check the url for the unique identifier. Repl
 * Wellcome Library\
 `https://wellcomelibrary.org/iiif/b30334615/manifest`
 * Niedersächsische Staats- und Universitätsbibliothek Göttingen\
-`https://gdz.sub.uni-goettingen.de/id/PPN785314261`
+`https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN785314261/manifest`
 
 ### Images
 * Wellcome Library\
