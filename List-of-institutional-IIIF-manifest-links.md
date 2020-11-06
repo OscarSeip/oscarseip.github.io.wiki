@@ -12,7 +12,8 @@ Navigate to the digital object and check the url for the unique identifier. Repl
 `https://haab-digital.klassik-stiftung.de/viewer/rest/iiif/manifests/1222642654/manifest/`
 * Wellcome Library\
 `https://wellcomelibrary.org/iiif/b30334615/manifest`\
-
+* Niedersächsische Staats- und Universitätsbibliothek Göttingen\
+`https://gdz.sub.uni-goettingen.de/id/PPN785314261`
 
 ### Images
 * Wellcome Library\
