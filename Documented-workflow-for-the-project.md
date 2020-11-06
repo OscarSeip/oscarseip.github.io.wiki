@@ -1,4 +1,4 @@
-# Source
+# Sources
 ### Bibliographical tools
 A bibliography of all the books that have the word theatre in their title has been created in Zotero. To each item, the original location of the IIIF manifest(s), additional digitisations, and other relevant material has been added as an URI attachment (i.e. no physical files have been added). Furthemore, the tag function of Zotero is used to classify the topics of the books on a meta-level and related items have been linked (e.g. translations). This bibliography has been published as a public group with closed membership, enabling easy access to the database and allowing for future crowdsourcing initiatives. See the page here: [https://www.zotero.org/groups/2586230/theatres_of_knowledge/library](https://www.zotero.org/groups/2586230/theatres_of_knowledge/library)
 
