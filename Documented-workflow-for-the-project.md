@@ -7,7 +7,7 @@ The original IIIF manifests have been copied to a Github repository, which makes
 
 ### Annotations
 In order to add annotations to the printed books we have relied for this project on Glen Robson's [Simple Annotation Server](https://github.com/glenrobson/SimpleAnnotationServer). Annotations are exported from the SAS tool as an JSON annotation list, which relates to a specific page in the manifest (used as the filename). These annotations lists are then stored within the manifest folder in a subfolder called lists./ 
-The annotations are linked into the manifests through the "OtherContent" property, which is included after the images array (see example below; for a detailed description see [Hosting the annotations locally and linking to a manifest](https://github.com/glenrobson/SimpleAnnotationServer/blob/master/doc/DownloadAnnotations.md#hosting-the-annotations-locally-and-linking-to-a-manifest). 
+The annotations are linked into the manifests through the "OtherContent" property, which is included after the images array (see example below; for a detailed description see [Hosting the annotations locally and linking to a manifest.](https://github.com/glenrobson/SimpleAnnotationServer/blob/master/doc/DownloadAnnotations.md#hosting-the-annotations-locally-and-linking-to-a-manifest) 
 
               "@id":"https://iiif.lib.virginia.edu/iiif/dl/uva-lib:830320/canvas/c26",
                "@type":"sc:Canvas",
