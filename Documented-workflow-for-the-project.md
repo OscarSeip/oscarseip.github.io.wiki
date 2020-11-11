@@ -3,12 +3,25 @@
 A bibliography of all the books that have the word theatre in their title has been created in Zotero. To each item, the original location of the IIIF manifest(s), additional digitisations, and other relevant material has been added as an URI attachment (i.e. no physical files have been added). Furthemore, the tag function of Zotero is used to classify the topics of the books on a meta-level and related items have been linked (e.g. translations). This bibliography has been published as a public group with closed membership, enabling easy access to the database and allowing for future crowdsourcing initiatives. See the page here: [https://www.zotero.org/groups/2586230/theatres_of_knowledge/library](https://www.zotero.org/groups/2586230/theatres_of_knowledge/library)
 
 ### Digital repository
-The original IIIF manifests have been copied to a Github repository, which makes it possible to change the properties and metadata that is included in the manifest. Each of these copied manifests is stored in a folder, which corresponds to an unique identifier that has been assigned by Zotero. This identifier can be viewed by exporting the library or by reading the url in the Public Zotero Library when the item is selected.
+The original IIIF manifests have been copied to a Github repository, which makes it possible to change the properties and metadata that is included in the manifest. Future work can be undertaken to standardise the structure or family treestructure of the manifests. Each of the copied manifests is stored in a folder whose name corresponds to an unique identifier that has been automatically assigned by Zotero. This identifier can be viewed by exporting the library or by reading the url in the Public Zotero Library when the item is selected.
 
-### Annotation
-In order to add annotations to the printed books we have relied for this project on Glen Robson's [Simple Annotation Server](https://github.com/glenrobson/SimpleAnnotationServer)
+### Annotations
+In order to add annotations to the printed books we have relied for this project on Glen Robson's [Simple Annotation Server](https://github.com/glenrobson/SimpleAnnotationServer). Annotations are exported from the SAS tool as an JSON annotation list, which relates to a specific page in the manifest (used as the filename). These annotations lists are then stored within the manifest folder in a subfolder called lists./ 
+The annotations are linked into the manifests through the "OtherContent" property, which is included after the images array (see example below; for a detailed description see [Hosting the annotations locally and linking to a manifest](https://github.com/glenrobson/SimpleAnnotationServer/blob/master/doc/DownloadAnnotations.md#hosting-the-annotations-locally-and-linking-to-a-manifest). 
 
-### Transcription
+              "@id":"https://iiif.lib.virginia.edu/iiif/dl/uva-lib:830320/canvas/c26",
+               "@type":"sc:Canvas",
+               ...
+               "images":[
+               ...
+               ],
+               "otherContent": [
+            {
+              "@id": "https://raw.githubusercontent.com/OscarSeip/oscarseip.github.io/master/Manifests/7LICDDCH/lists/c26.json",
+              "@type": "sc:AnnotationList"
+            }]
+
+### Transcriptions
 For this project, we have relied on the Transkribus platform for OCR and HTR transcriptions of the manifests.
 
 # Presentation
