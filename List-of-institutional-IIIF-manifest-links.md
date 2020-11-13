@@ -6,6 +6,8 @@ Navigate to the digital object and check the url for the unique identifier. Repl
 ### Books and manuscripts
 * Bayerische Staatsbibliothek\
 `https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11111565`
+* Bibliothèque nationale de France\
+`https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3143789/manifest.json`
 * The Internet Archive\
 `https://iiif.archivelab.org/iiif/teatroseraficode00salv/manifest.json`
 * Herzog August Amalia Bibliothek\
