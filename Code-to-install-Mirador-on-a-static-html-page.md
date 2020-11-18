@@ -1,4 +1,4 @@
-The following code can be pasted into a static html webpage in order to install Mirador (for more information see: https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions#q-how-do-i-install-mirador). Then, in order to add your own manifests, you can  replace the examples that are provided in the "catalog" with your own. You can find additional configuration options here: https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js
+The following code can be pasted into a static html webpage in order to install Mirador (for more information see: https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions#q-how-do-i-install-mirador or use this example: https://glitch.com/edit/#!/mirador-start?path=index.html%3A20%3A37). Then, in order to add your own manifests, you can  replace the examples that are provided in the "catalog" with your own. You can find additional configuration options here: https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js
 
 
     <!DOCTYPE html>
