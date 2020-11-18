@@ -6,19 +6,25 @@ The following code can be pasted into a static html webpage in order to install 
     <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/mirador@latest/dist/mirador.min.js"></script>
     </head>
+
     <body>
-    <div id="my-mirador"></div> 
-    <script src="https://unpkg.com/mirador@rc/dist/mirador.min.js"></script>
+    <h1>My Mirador</h1>
+    <div id="mirador"></div>
+
     <script type="text/javascript">
-      var mirador = Mirador.viewer({
-        "id": "my-mirador",
+
+      const mirador = Mirador.viewer({
+        "id": "mirador",
         "selectedTheme": "dark",
         "openManifestsPage": true,
         "workspace": {
         "isWorkspaceAddVisible": true
         },
+
       "catalog" : [
           {"manifestId": "https://raw.githubusercontent.com/OscarSeip/oscarseip.github.io/master/Manifests/7LICDDCH/manifest.json", "provider": "University of Virginia Library"}, /* Perrière, Le theatre de bons engins, 1540 */
           {"manifestId": "https://raw.githubusercontent.com/OscarSeip/oscarseip.github.io/master/Manifests/6AVF8YTD/manifest.json", "provider": "BSB"}, /* Cardano, Artis magnae, 1545 */
