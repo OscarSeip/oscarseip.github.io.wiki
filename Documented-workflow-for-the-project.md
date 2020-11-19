@@ -30,4 +30,6 @@ The Mirador viewer calls the manifests from their location in the Github reposit
 
 # Deployment
 ### Github Pages
-The Mirador viewer has been embedded on a static html page, hosted on Github (see: [https://oscarseip.github.io/](https://oscarseip.github.io/)). All other data and documentation has been gathered and made accessible here, too.  Information on how to create your own Github.io site can be found here: https://pages.github.com/ 
+The Mirador viewer has been embedded on a static html page, hosted on Github (see: [https://oscarseip.github.io/](https://oscarseip.github.io/)). Please see [Code to install Mirador on a static html page](https://github.com/OscarSeip/oscarseip.github.io/wiki/Code-to-install-Mirador-on-a-static-html-page) on how to install the Mirador viewer.
+
+All other data and documentation has been gathered and made accessible on this website, too.  Information on how to create your own Github.io site can be found here: https://pages.github.com/ 
